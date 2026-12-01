@@ -17,6 +17,9 @@ include:development
 # Расширение SponsorBlock для Youtube
 sponsor.ajay.app
 
+# Apple Privacy Relay
+mask-api.icloud.com
+
 play.google.com
 pages.dev
 netflix.com
