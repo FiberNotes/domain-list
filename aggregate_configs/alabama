@@ -17,10 +17,6 @@ include:development
 # Расширение SponsorBlock для Youtube
 sponsor.ajay.app
 
-# 1080p для Twitch 
-usher.ttvnw.net
-gql.twitch.tv
-
 play.google.com
 pages.dev
 netflix.com
