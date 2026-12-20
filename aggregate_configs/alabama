@@ -13,6 +13,7 @@ include:whatsapp
 include:x
 include:telegram
 include:development
+include:primevideo
 
 # Расширение SponsorBlock для Youtube
 sponsor.ajay.app
@@ -32,3 +33,4 @@ soundcloud.com
 ntc.party
 cloudblast.io
 ledger.com
+disneyplus.com
